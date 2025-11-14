@@ -1,0 +1,14 @@
+# Polymarket dependencies
+py-clob-client
+python-dotenv
+
+# Limitless Exchange dependencies
+requests>=2.31.0
+eth-account>=0.10.0
+web3>=6.0.0
+
+# Optional: WebSocket support for real-time data
+python-socketio[asyncio]>=5.10.0
+
+# Shared dependencies
+pytz>=2023.3
